@@ -1,0 +1,286 @@
+{
+  "pins": {
+    "kim_2019_htcas9.xlsx": {
+      "url": "https://raw.githubusercontent.com/OrensteinLab/DeepCRISTL/main/CRISPROn/data/main_dataframes/kim.xlsx",
+      "citation": "Kim et al., Science Advances 2019 (DeepSpCas9 / HT_Cas9 13,374 30-nt SpCas9 guides)",
+      "bytes": 1569937,
+      "sha256": "c6f1472d474cd2b8c466e0e7a6317399c8aad714f9f0062d03edad05f2f59b30"
+    },
+    "azimuth_2016_fc_res.csv": {
+      "url": "https://raw.githubusercontent.com/MicrosoftResearch/Azimuth/master/azimuth/data/FC_plus_RES_withPredictions.csv",
+      "citation": "Doench et al., Nature Biotechnology 2016 (Rule Set 2 / Azimuth 5,310 human/mouse gene-annotated guides)",
+      "bytes": 510632,
+      "sha256": "97a4fda9481985d5e4ea6b18bb52e17b1c953913fbb901f56a134ec3c31f2972"
+    },
+    "hart_2016_hct116.tsv": {
+      "url": "https://raw.githubusercontent.com/OrensteinLab/DeepCRISTL/main/data/main_dataframes/u6t7/hart2016-Hct1162lib1Avg.tsv",
+      "citation": "Hart et al., Cell 2015 / Haeussler et al., Genome Biology 2016 (HCT116 endogenous essential-gene knockouts)",
+      "bytes": 1277544,
+      "sha256": "68705c34adb94b40704dc83a069e9d32cf2a41703aa386ded6dd81130813b037"
+    }
+  },
+  "regimes": {
+    "Kim2019_SeqDisjoint": {
+      "raw_n": 13374,
+      "deduplicated_n": 13352,
+      "group_type": "12mer_seed_and_core_union_find",
+      "n_groups": 13300,
+      "high_eff_threshold": 0.55,
+      "high_eff_count": 4039,
+      "high_eff_rate_pct": 30.25,
+      "target_unit": "indel_fraction (background-subtracted % / 100)",
+      "n_seq_only_features": 700,
+      "n_thermo_features": 104,
+      "n_full_features": 804,
+      "splits": [
+        {
+          "seed": 2026,
+          "n_train": 9346,
+          "n_val": 1335,
+          "n_test": 2671,
+          "n_test_groups": 2664
+        },
+        {
+          "seed": 2027,
+          "n_train": 9346,
+          "n_val": 1335,
+          "n_test": 2671,
+          "n_test_groups": 2649
+        },
+        {
+          "seed": 2028,
+          "n_train": 9346,
+          "n_val": 1335,
+          "n_test": 2671,
+          "n_test_groups": 2661
+        },
+        {
+          "seed": 2029,
+          "n_train": 9346,
+          "n_val": 1335,
+          "n_test": 2671,
+          "n_test_groups": 2650
+        },
+        {
+          "seed": 2030,
+          "n_train": 9346,
+          "n_val": 1335,
+          "n_test": 2671,
+          "n_test_groups": 2663
+        }
+      ],
+      "orig_train_test_overlap_purged": 15
+    },
+    "Azimuth_GeneDisjoint": {
+      "raw_n": 5310,
+      "deduplicated_n": 4379,
+      "group_type": "human_target_gene",
+      "n_groups": 17,
+      "high_eff_threshold": 0.75,
+      "high_eff_count": 1092,
+      "high_eff_rate_pct": 24.94,
+      "target_unit": "score_drug_gene_rank [0, 1]",
+      "n_seq_only_features": 700,
+      "n_thermo_features": 104,
+      "n_full_features": 804,
+      "splits": [
+        {
+          "seed": 2026,
+          "n_train": 1754,
+          "n_val": 1379,
+          "n_test": 1246,
+          "n_test_groups": 4
+        },
+        {
+          "seed": 2027,
+          "n_train": 2470,
+          "n_val": 719,
+          "n_test": 1190,
+          "n_test_groups": 2
+        },
+        {
+          "seed": 2028,
+          "n_train": 2467,
+          "n_val": 754,
+          "n_test": 1158,
+          "n_test_groups": 7
+        },
+        {
+          "seed": 2029,
+          "n_train": 2297,
+          "n_val": 924,
+          "n_test": 1158,
+          "n_test_groups": 8
+        },
+        {
+          "seed": 2030,
+          "n_train": 2423,
+          "n_val": 924,
+          "n_test": 1032,
+          "n_test_groups": 5
+        }
+      ]
+    },
+    "Hart2016_GeneDisjoint": {
+      "raw_n": 4239,
+      "deduplicated_n": 4239,
+      "group_type": "human_target_gene",
+      "n_groups": 829,
+      "high_eff_threshold": 0.25,
+      "high_eff_count": 1348,
+      "high_eff_rate_pct": 31.8,
+      "target_unit": "modFreq / 10.0 (endogenous knockout depletion)",
+      "n_seq_only_features": 700,
+      "n_thermo_features": 104,
+      "n_full_features": 804,
+      "splits": [
+        {
+          "seed": 2026,
+          "n_train": 2972,
+          "n_val": 424,
+          "n_test": 843,
+          "n_test_groups": 167
+        },
+        {
+          "seed": 2027,
+          "n_train": 2970,
+          "n_val": 429,
+          "n_test": 840,
+          "n_test_groups": 164
+        },
+        {
+          "seed": 2028,
+          "n_train": 2969,
+          "n_val": 424,
+          "n_test": 846,
+          "n_test_groups": 167
+        },
+        {
+          "seed": 2029,
+          "n_train": 2971,
+          "n_val": 429,
+          "n_test": 839,
+          "n_test_groups": 162
+        },
+        {
+          "seed": 2030,
+          "n_train": 2971,
+          "n_val": 426,
+          "n_test": 842,
+          "n_test_groups": 165
+        }
+      ]
+    }
+  },
+  "cross_study_spacer_overlaps": {
+    "Kim2019_vs_Azimuth": 3698,
+    "Kim2019_vs_Hart2016": 32,
+    "Azimuth_vs_Hart2016": 0
+  },
+  "thermo_feature_names": [
+    "dg_dna_spacer",
+    "dh_dna_spacer",
+    "ds_dna_spacer",
+    "dg_rnadna_spacer",
+    "dh_rnadna_spacer",
+    "ds_rnadna_spacer",
+    "dg_rloop_spacer",
+    "dg_dna_full30",
+    "dg_rnadna_full30",
+    "dg_rloop_full30",
+    "tm_dna_spacer",
+    "tm_rnadna_spacer",
+    "tm_rloop_diff",
+    "dg_dna_flank_l",
+    "dg_rd_flank_l",
+    "dg_rloop_flank_l",
+    "dg_dna_distal",
+    "dg_rd_distal",
+    "dg_rloop_distal",
+    "tm_rd_distal",
+    "dg_dna_mid",
+    "dg_rd_mid",
+    "dg_rloop_mid",
+    "tm_rd_mid",
+    "dg_dna_cut_zone",
+    "dg_rd_cut_zone",
+    "dg_rloop_cut_zone",
+    "dg_dna_seed8",
+    "dg_rd_seed8",
+    "dg_rloop_seed8",
+    "tm_rd_seed8",
+    "dg_dna_core_seed5",
+    "dg_rd_core_seed5",
+    "dg_rloop_core_seed5",
+    "dg_dna_pam_right",
+    "dg_rd_pam_right",
+    "dg_rloop_pam_right",
+    "dg_rd_seed_minus_distal",
+    "dg_dna_seed_minus_distal",
+    "dg_rloop_seed_minus_distal",
+    "rloop_zip_barrier_max",
+    "rloop_zip_barrier_min",
+    "rloop_zip_barrier_span",
+    "rloop_zip_at_pos17_cut",
+    "rloop_zip_at_pos13_seed",
+    "rloop_zip_at_pos8_mid",
+    "rloop_zip_peak_pos",
+    "win5_dna_min",
+    "win5_dna_max",
+    "win5_dna_std",
+    "win5_rd_min",
+    "win5_rd_max",
+    "win5_rd_std",
+    "win5_rloop_min",
+    "win5_rloop_max",
+    "win5_rloop_std",
+    "mfe_spacer_20",
+    "pair_prop_spacer_mean",
+    "pair_prop_spacer_max",
+    "pair_prop_seed_mean",
+    "pair_prop_distal_mean",
+    "mfe_spacer_scaffold_42",
+    "delta_mfe_scaffold_disruption",
+    "scaffold_interf_spacer_mean",
+    "scaffold_interf_seed_mean",
+    "scaffold_interf_handle_mean",
+    "max_spacer_scaffold_stem",
+    "max_seed_scaffold_stem",
+    "gc_frac_spacer",
+    "gc_extreme_penalty",
+    "gc_frac_seed8",
+    "gc_frac_core4",
+    "gc_frac_distal8",
+    "gc_frac_cut_zone",
+    "gc_frac_full30",
+    "gc_skew",
+    "at_skew",
+    "purine_frac_spacer",
+    "purine_frac_seed4",
+    "t_frac_seed4",
+    "g_at_pos20",
+    "c_at_pos20",
+    "t_at_pos20",
+    "c_at_pos18",
+    "g_at_pos16",
+    "max_homopolymer_A",
+    "max_homopolymer_C",
+    "max_homopolymer_G",
+    "max_homopolymer_T",
+    "has_pol3_tttt",
+    "has_pol3_ttt",
+    "has_gggg_gquad",
+    "has_gcc_pam_prox",
+    "has_tt_pam_prox",
+    "shannon_entropy_mono",
+    "shannon_entropy_di",
+    "dna_flex_step_frac",
+    "dna_rigid_step_frac",
+    "cpg_dinuc_count",
+    "pam_n_is_c",
+    "pam_n_is_g",
+    "pam_n_is_t",
+    "pam_plus1_is_g",
+    "pam_plus1_is_c"
+  ]
+}

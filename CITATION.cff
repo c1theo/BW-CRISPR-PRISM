@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use BW-CRISPR-PRISM, please cite this preprint and repository."
+type: software
+title: "BW-CRISPR-PRISM: Commercial-Permissive Multi-Study Human CRISPR-Cas9 sgRNA On-Target Editing Efficiency Prediction and Split-Conformal Guide Screening"
+authors:
+  - family-names: "Coleman"
+    given-names: "Theo"
+    affiliation: "BespokeWorks AI Ltd, Birmingham, UK"
+date-released: "2026-12-27"
+version: "1.0.0"
+license: "MIT"
+url: "https://bespokeworks.ai"
+repository-code: "https://github.com/c1theo/BW-CRISPR-PRISM"
